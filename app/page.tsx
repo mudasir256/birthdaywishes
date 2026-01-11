@@ -49,6 +49,7 @@ export default function Home() {
           <ImageGallery onModalOpen={setIsModalOpen} />
           <BirthdayWishes />
           <FutureDreams />
+          
           <FinalMessage />
         </>
       )}
