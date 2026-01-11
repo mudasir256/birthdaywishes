@@ -195,10 +195,10 @@ export default function Hero() {
             className="space-y-4 mb-12 max-w-2xl mx-auto"
           >
             <p className="text-lg sm:text-xl md:text-2xl text-gray-600 font-light">
-              Today is not just your birthday, it's a celebration of the incredible person you are
+              Today is not just your birthday, it&apos;s a celebration of the incredible person you are
             </p>
             <p className="text-base sm:text-lg md:text-xl text-gray-500 font-light italic">
-              Every moment with you is a gift, and I'm grateful for all of them
+              Every moment with you is a gift, and I&apos;m grateful for all of them
             </p>
           </motion.div>
           
@@ -249,7 +249,7 @@ export default function Hero() {
             className="bg-gradient-to-br from-pink-50 to-purple-50 rounded-3xl p-8 md:p-12 shadow-xl border border-pink-200/50 max-w-3xl mx-auto mb-12"
           >
             <p className="text-lg sm:text-xl md:text-2xl text-gray-700 leading-relaxed font-light">
-              "You are my sunshine, my happiness, and my everything. On this special day, I want you to know how much you mean to me. Here's to another year of adventures, laughter, and love together. I love you more than words can express! 💕"
+              &quot;You are my sunshine, my happiness, and my everything. On this special day, I want you to know how much you mean to me. Here&apos;s to another year of adventures, laughter, and love together. I love you more than words can express! 💕&quot;
             </p>
           </motion.div>
 

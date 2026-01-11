@@ -50,7 +50,7 @@ export default function FutureDreams() {
           Our Future Dreams Together 🌈
         </h2>
         <p className="text-center text-gray-500 text-lg mb-8">
-          All the beautiful things we'll do together
+          All the beautiful things we&apos;ll do together
         </p>
         
         {/* Featured Images Grid */}
@@ -131,7 +131,7 @@ export default function FutureDreams() {
           className="mt-12 text-center"
         >
           <p className="text-2xl md:text-3xl text-gray-700 font-light italic">
-            "The best is yet to come" 💕
+            &quot;The best is yet to come&quot; 💕
           </p>
         </motion.div>
       </motion.div>

@@ -59,7 +59,7 @@ export default function RomanticQuotes() {
             >
               <div className="text-4xl mb-4">💕</div>
               <p className="text-gray-700 text-lg md:text-xl italic mb-4 leading-relaxed">
-                "{item.quote}"
+                &quot;{item.quote}&quot;
               </p>
               <p className="text-gray-500 text-sm md:text-base font-medium">
                 — {item.author}

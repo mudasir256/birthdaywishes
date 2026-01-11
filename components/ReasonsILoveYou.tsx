@@ -47,7 +47,7 @@ export default function ReasonsILoveYou() {
           Reasons I Love You 💕
         </h2>
         <p className="text-center text-gray-500 text-lg mb-12">
-          Just a few of the countless reasons why you're amazing
+          Just a few of the countless reasons why you&apos;re amazing
         </p>
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">

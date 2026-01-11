@@ -50,7 +50,7 @@ export default function LoveLetter() {
             <p>
               You are the light that brightens my darkest days, the smile that makes everything better, 
               and the love that gives my life meaning. Every moment with you feels like a gift, and I cherish 
-              each memory we've created together.
+              each memory we&apos;ve created together.
             </p>
             
             <p>
@@ -59,7 +59,7 @@ export default function LoveLetter() {
             </p>
             
             <p>
-              Here's to another year of adventures, laughter, and growing old together. May all your 
+              Here&apos;s to another year of adventures, laughter, and growing old together. May all your 
               dreams come true, and may our love continue to grow stronger with each passing day.
             </p>
             
